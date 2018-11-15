@@ -1,4 +1,4 @@
 **Wiki**
-* [Home]
+* [Home] (https://github.com/BenHuijskes/dummytestspace/wiki)
 **Getting started**
-* [Patch Notes]
+* [Patch Notes] (https://github.com/BenHuijskes/dummytestspace/wiki/Patch-Notes)
